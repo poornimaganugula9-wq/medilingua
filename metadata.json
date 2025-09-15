@@ -1,0 +1,8 @@
+{
+  "name": "Copy of MediLingua",
+  "description": "An AI-powered app to scan, understand, and manage medical prescriptions and reports. It offers multi-language support, medication reminders, hospital suggestions, and an emergency alert system for users.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
